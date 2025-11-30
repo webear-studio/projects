@@ -1,0 +1,204 @@
+/* Courses Section Styles */
+.courses {
+    padding: 80px 0;
+    background: linear-gradient(180deg, var(--bg-white) 0%, var(--bg-gray-light) 100%);
+}
+
+.courses-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+.courses-header {
+    text-align: center;
+    margin-bottom: 4rem;
+    animation: fadeInUp 0.8s ease;
+}
+
+.courses-header-badge {
+    display: inline-block;
+    padding: 0.5rem 1.25rem;
+    background: linear-gradient(135deg, rgba(79, 70, 229, 0.1), rgba(245, 158, 11, 0.1));
+    border: 2px solid var(--primary-light);
+    border-radius: 50px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+.courses-header-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 1rem;
+}
+
+.courses-header-subtitle {
+    font-size: 1.1rem;
+    color: var(--text-secondary);
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.courses-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+}
+
+.courses-card {
+    background-color: var(--bg-white);
+    border-radius: var(--border-radius);
+    overflow: hidden;
+    box-shadow: var(--shadow-md);
+    transition: var(--transition);
+    animation: fadeInUp 0.8s ease;
+    animation-fill-mode: both;
+}
+
+.courses-card:nth-child(1) { animation-delay: 0.1s; }
+.courses-card:nth-child(2) { animation-delay: 0.2s; }
+.courses-card:nth-child(3) { animation-delay: 0.3s; }
+.courses-card:nth-child(4) { animation-delay: 0.4s; }
+
+.courses-card:hover {
+    transform: translateY(-10px);
+    box-shadow: var(--shadow-xl);
+}
+
+.courses-card-image {
+    position: relative;
+    width: 100%;
+    height: 220px;
+    overflow: hidden;
+}
+
+.courses-card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+    background: linear-gradient(135deg, var(--primary-light), var(--secondary-color));
+}
+
+.courses-card:hover .courses-card-image img {
+    transform: scale(1.1);
+}
+
+.courses-card-badge {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    padding: 0.5rem 1rem;
+    background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+    color: white;
+    font-size: 0.85rem;
+    font-weight: 600;
+    border-radius: 50px;
+    box-shadow: var(--shadow-md);
+}
+
+.courses-card-badge-premium {
+    background: linear-gradient(135deg, var(--secondary-color), var(--secondary-dark));
+}
+
+.courses-card-badge-special {
+    background: linear-gradient(135deg, var(--accent-color), #059669);
+}
+
+.courses-card-badge-kids {
+    background: linear-gradient(135deg, #EC4899, #BE185D);
+}
+
+.courses-card-content {
+    padding: 1.5rem;
+}
+
+.courses-card-title {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin-bottom: 1rem;
+}
+
+.courses-card-description {
+    font-size: 0.95rem;
+    color: var(--text-secondary);
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+}
+
+.courses-card-details {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--border-color);
+}
+
+.courses-card-detail {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+    font-weight: 500;
+}
+
+.courses-card-button {
+    width: 100%;
+    padding: 0.875rem;
+    background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+    color: white;
+    border: none;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.courses-card-button:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-lg);
+}
+
+/* Responsive Design */
+@media (max-width: 968px) {
+    .courses-header-title {
+        font-size: 2rem;
+    }
+
+    .courses-grid {
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 1.5rem;
+    }
+
+    .courses-card-image {
+        height: 200px;
+    }
+}
+
+@media (max-width: 480px) {
+    .courses-header-title {
+        font-size: 1.75rem;
+    }
+
+    .courses-header-subtitle {
+        font-size: 1rem;
+    }
+
+    .courses-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .courses-card-title {
+        font-size: 1.25rem;
+    }
+
+    .courses-card-details {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+}
